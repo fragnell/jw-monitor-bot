@@ -1,5 +1,6 @@
 {
   "videos": [
+    "6b11199b9e894afda78aeb5c",
     "6b0ef4bd9e894afda783afdc",
     "6b0d3b769e894afda775a781",
     "6b0701719e894afda766bcc9",
@@ -11,6 +12,8 @@
     "6aeb272260ac0cba6a8b03ca"
   ],
   "news": [
+    "eritrea/I-64-Testimoni-detenuti-in-Eritrea-hanno-trascorso-in-carcere-complessivamente-oltre-400-anni",
+    "dal-mondo/PENE-DETENTIVE-Con-laiuto-di-Geova-niente-è-impossibile",
     "stati-uniti/I-Testimoni-acquistano-una-proprietà-nei-pressi-della-sede-mondiale-di-Warwick-nello-stato-di-New-York",
     "stati-uniti/Racconti-basati-sulla-Bibbia-da-un-secolo-rafforzano-la-fede-e-arrivano-al-cuore",
     "russia/Anticipato-il-rilascio-del-fratello-Boris-Andreev",
@@ -24,12 +27,10 @@
     "dal-mondo/Aggiornamento-dal-Corpo-Direttivo-n-7-2026",
     "russia/In-Russia-rilasciati-tre-fratelli",
     "ucraina/Ucraina-quattro-fratelli-incarcerati-per-obiezione-di-coscienza-e-uno-rilasciato",
-    "armenia/La-Corte-europea-dei-diritti-delluomo-si-pronuncia-a-favore-della-costruzione-di-Sale-del-Regno-in-Armenia",
-    "russia/Aleksandr-Pajsov-condannato-a-due-anni-di-carcere",
     "dal-mondo/testimoni-di-geova-in-prigione"
   ],
   "magazines": [
-    "torre-di-guardia-studio-settembre-2026",
+    "torre-di-guardia-studio-ottobre-2026",
     "svegliatevi-n1-2026",
     "svegliatevi-n1-2025",
     "svegliatevi-n1-2024",
@@ -42,12 +43,12 @@
     "torre-di-guardia-studio-gennaio-2027",
     "torre-di-guardia-studio-dicembre-2026",
     "torre-di-guardia-studio-novembre-2026",
-    "torre-di-guardia-studio-ottobre-2026",
+    "torre-di-guardia-studio-settembre-2026",
     "torre-di-guardia-studio-agosto-2026",
     "torre-di-guardia-studio-luglio-2026"
   ],
   "homepage": [
-    "biblioteca-digitale/articoli/altri-argomenti/black-out-tecnologici-cosa-dice-la-bibbia"
+    "biblioteca-digitale/riviste/torre-di-guardia-n2-2020-mag-giu/cosa-fara-regno-dio"
   ],
   "daily_text_id": "2026-12-07",
   "watchtower_id": "r6/lp-i/2026566",
@@ -60,9 +61,9 @@
     "featured": 0
   },
   "featured": [
-    "biblioteca-digitale/riviste/wp20130201/figlio-disabile",
-    "cosa-dice-la-Bibbia/scienza/frutto-di-un-progetto/ecolocalizzazione-pipistrello",
-    "biblioteca-digitale/riviste/svegliatevi-n1-2026/combattere-solitudine-amici"
+    "biblioteca-digitale/articoli/altri-argomenti/giusto-e-sbagliato",
+    "cosa-dice-la-Bibbia/scienza/frutto-di-un-progetto/differenziamento-cellulare",
+    "biblioteca-digitale/articoli/altri-argomenti/black-out-tecnologici-cosa-dice-la-bibbia"
   ],
   "reminders": [],
   "weekly_digest_week": "2026-W49"
