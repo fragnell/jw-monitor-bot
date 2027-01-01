@@ -2266,5 +2266,23 @@
     "type": "magazines",
     "id": "torre-di-guardia-n1-2027",
     "title": "Torre Di Guardia N1 2027"
+  },
+  {
+    "date": "2027-01-01 06:01",
+    "type": "news",
+    "id": "dal-mondo/CONDANNATE-TRE-SORELLE-UNA-IN-CARCERE-Continuerò-a-servire-Geova",
+    "title": "Condannate Tre Sorelle Una In Carcere Continuerò A Servire Geova"
+  },
+  {
+    "date": "2027-01-01 06:01",
+    "type": "homepage",
+    "id": "biblioteca-digitale/articoli/altri-argomenti/2027-speranza-futuro-bibbia",
+    "title": "2027: come trovare vera speranza"
+  },
+  {
+    "date": "2027-01-01 06:01",
+    "type": "featured",
+    "id": "biblioteca-digitale/riviste/svegliatevi-n2-2018-luglio-agosto/raggiungere-un-obiettivo",
+    "title": "Famiglia felice: obiettivi"
   }
 ]
